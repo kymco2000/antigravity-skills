@@ -1,0 +1,7 @@
+﻿.DS_Store
+Thumbs.db
+*.tmp
+*token*.json
+*credentials.json
+!*example.json
+!*template.json
