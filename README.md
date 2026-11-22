@@ -41,6 +41,7 @@ curl -fsSL https://raw.githubusercontent.com/kymco2000/antigravity-skills/main/i
 - **antigravity-firebase**：連接 Firebase MCP 進行雲端專案管理。
 
 ### 3. 公共工程、土木與營建管理
+- **[rebar-drawing-takeoff](skills/rebar-drawing-takeoff/SKILL.md)**：鋼筋原圖解析、施工部位簡圖、逐支檢料與加工訂料表；附[可直接使用的指令](skills/rebar-drawing-takeoff/references/task-prompt.md)，區分圖算與確認加工數據。
 - **公共工程專案經理 (PCM)**：公共工程全生命週期（規劃、設計、招標、施工、驗收）管理顧問。
 - **公共工程抽查驗智能助理**：三級品管抽查驗流程比對與檢驗紀錄自動化產出。
 - **公共工程施工照片分析與檢驗專家**：施工照片辨識、工程品質判讀與自主檢查表數據生成。

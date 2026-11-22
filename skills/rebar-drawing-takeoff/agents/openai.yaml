@@ -1,0 +1,4 @@
+interface:
+  display_name: "鋼筋圖解析與加工訂料"
+  short_description: "依工程原圖製作部位配筋簡圖、逐支檢料與可追溯加工訂料表"
+  default_prompt: "使用 $rebar-drawing-takeoff，依本案原圖與標單完成所有部位的配筋簡圖、鋼筋檢料及加工訂料表。"
